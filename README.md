@@ -62,6 +62,16 @@ on top of an existing internal MCP server. The bot can:
 | `discover.py` | Standalone script to dump the MCP server's tool schema |
 | `_smoke_test.py` | End-to-end agent test (no UI) |
 
+## Demo screenshots
+
+See [`screenshots/`](./screenshots) for captures of the live app handling:
+
+1. Anonymous catalog browsing
+2. A privileged action being refused before login
+3. Customer authentication via email + PIN
+4. A logged-in customer's order history
+5. The full two-step order placement flow (summary → confirmation → placed)
+
 ## Run locally
 
 ```bash
