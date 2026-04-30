@@ -1,0 +1,6 @@
+gradio>=5.0
+openai-agents>=0.14
+mcp[cli]>=1.27
+python-dotenv>=1.0
+httpx>=0.28
+pydantic>=2.7
